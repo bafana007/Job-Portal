@@ -417,3 +417,135 @@ button,textarea,input{color:inherit}
   .profile-form-actions{align-items:stretch;flex-direction:column}
   .profile-form-actions button{width:100%}
 }
+.portal-theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;padding:9px 11px;border:1px solid #344143;border-radius:9px;background:#151d1e;color:#d9e3df;font-size:10px;font-weight:700;white-space:nowrap;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.portal-theme-toggle:hover{border-color:#79514a;color:#ffc0b6}
+.portal.theme-light{background:#f4f6f7;color:#27343b}
+.theme-light .portal-header{background:rgba(255,255,255,.97);border-color:#e1e6e8}
+.theme-light .portal-brand{color:#202b32}
+.theme-light .portal-brand small{color:#78858b}
+.theme-light .portal-nav button{color:#64727a}
+.theme-light .portal-nav button.active{color:#202b32}
+.theme-light .portal-nav b{background:#edf0f1;color:#58666d}
+.theme-light .portal-account,.theme-light .portal-theme-toggle{background:#fff;border-color:#dbe1e3;color:#39474e}
+.theme-light .portal-account small{color:#78858b}
+.theme-light .portal-account.is-current{background:#fff3f1;border-color:#edb4ae}
+.theme-light .portal-signout{background:#fff;border-color:#dbe1e3;color:#69767c}
+.theme-light .portal-menu{background:#fff;border-color:#dbe1e3;color:#39474e}
+.theme-light .portal-mobile{background:#fff;border-color:#e1e6e8;box-shadow:0 12px 24px #17212b14}
+.theme-light .portal-mobile button{color:#47565d}
+.theme-light .portal-hero h1{color:#202b32}
+.theme-light .portal-hero-copy>p{color:#637179}
+.theme-light .portal-search{background:#fff;border-color:#d9e0e2;box-shadow:0 12px 28px #17212b0d}
+.theme-light .portal-search input{color:#28363d}
+.theme-light .portal-search input::placeholder{color:#88949a}
+.theme-light .portal-stats,.theme-light .category-strip{background:#fff;border-color:#e0e6e8;box-shadow:0 12px 30px #17212b0b}
+.theme-light .portal-stats b,.theme-light .category-strip>div b{color:#26343a}
+.theme-light .portal-stats span,.theme-light .category-strip>div small{color:#77858b}
+.theme-light .portal-stats>i{background:#e2e7e9}
+.theme-light .category-strip>button{background:#f6f8f8;color:#54636a}
+.theme-light .category-strip>button:hover,.theme-light .category-strip>button.selected{background:#fff1ef;border-color:#f1c0bb;color:#b83831}
+.theme-light .job-board-head p{color:#718087}
+.theme-light .job-card,.theme-light .empty-jobs,.theme-light .no-applications{background:#fff;border-color:#e0e6e8;box-shadow:0 9px 26px #17212b0a}
+.theme-light .job-card h3,.theme-light .empty-jobs h3,.theme-light .no-applications h3{color:#26343a}
+.theme-light .job-posted,.theme-light .job-meta span{color:#718087}
+.theme-light .job-description{color:#596970}
+.theme-light .chip.matched{background:#edf7f2;border-color:#d5eadf;color:#317c5f}
+.theme-light .job-card-highlights span{color:#65756f}
+.theme-light .job-card-footer{border-color:#e5e9ea}
+.theme-light .job-card-footer>div small{color:#77858b}
+.theme-light .job-card-footer .save-job{background:#f8f9f9;border-color:#e0e5e6;color:#67757a}
+.theme-light .job-card-footer .save-job:has(svg[fill="currentColor"]){background:#fff1ef;border-color:#f0c4bf;color:#d94b40}
+.theme-light .empty-jobs{color:#6e7c82}
+.theme-light .empty-jobs button{background:#fff;border-color:#d7dfe1;color:#425159}
+.theme-light .employer-banner{background:radial-gradient(ellipse at 15% 50%,#ffe8e3 0%,#fff5f1 42%,#f2f6f6 100%);border-color:#eadedb}
+.theme-light .employer-banner h2,.theme-light .banner-window>div b{color:#26343a}
+.theme-light .employer-banner p,.theme-light .employer-perks span{color:#65737a}
+.theme-light .banner-window{background:linear-gradient(150deg,#fff,#f4f6f5);border-color:#e3d3cf;box-shadow:0 20px 50px #38433c20}
+.theme-light .banner-spark{background:#fff;border-color:#efd7d2;box-shadow:0 9px 24px #38433c1c}
+.theme-light .portal-page,.theme-light .profile-page{color:#27343b}
+.theme-light .portal-form,.theme-light .application-list article,.theme-light .profile-panel{background:#fff;border-color:#e0e6e8;box-shadow:0 9px 26px #17212b0a}
+.theme-light .portal-form label,.theme-light .apply-modal label,.theme-light .profile-form>label{color:#45545b}
+.theme-light .portal-form input,.theme-light .portal-form select,.theme-light .portal-form textarea,.theme-light .apply-modal input,.theme-light .apply-modal textarea,.theme-light .profile-form input,.theme-light .auth-form input,.theme-light .auth-form select{background:#fff;border-color:#d8e0e2;color:#27343b}
+.theme-light .portal-form input[readonly],.theme-light .profile-form input[readonly]{background:#f2f4f5;color:#68767c}
+.theme-light .portal-form-actions,.theme-light .apply-modal form,.theme-light .application-list article{border-color:#e3e8e9}
+.theme-light .portal-form-actions span,.theme-light .portal-form-heading p,.theme-light .applications-head p,.theme-light .applications-head>span,.theme-light .application-list p,.theme-light .application-date{color:#69777e}
+.theme-light .application-list h3{color:#27343b}
+.theme-light .portal-footer{border-color:#e0e6e8;color:#69777e}
+.theme-light .apply-backdrop{background:rgba(22,31,34,.5)}
+.theme-light .apply-modal,.theme-light .apply-modal-detail{background:#fff;border-color:#dfe5e6;box-shadow:0 28px 80px #17212b26}
+.theme-light .apply-modal h2,.theme-light .apply-modal-detail h2,.theme-light .detail-section h3,.theme-light .detail-form-heading h3{color:#27343b}
+.theme-light .apply-company,.theme-light .detail-section>p,.theme-light .detail-form-heading p{color:#647279}
+.theme-light .modal-close{background:#f6f8f8;border-color:#dce2e4;color:#536168}
+.theme-light .detail-meta span{background:#f6f8f8;border-color:#e0e6e8;color:#596970}
+.theme-light .detail-callout{background:#eef8f3;border-color:#d9ece2;color:#398264}
+.theme-light .detail-callout b{color:#2e5846}
+.theme-light .detail-callout small{color:#668276}
+.theme-light .apply-modal-detail form{border-color:#e3e8e9}
+.theme-light .job-apply-card input[type="file"]{color:#596970!important}
+.theme-light .job-apply-card input[type="file"]::file-selector-button,.theme-light .job-apply-card input[type="file"]::-webkit-file-upload-button{background:#fff2ef;border-color:#f0c4bc;color:#a9443b}
+.theme-light .job-apply-card .resume-upload-label{background:#f8f9f9;border-color:#d8e0e2}
+.theme-light .portal-notice{box-shadow:0 12px 30px #17212b20}
+.theme-light .auth-card{background:#fff;border-color:#e0e6e8;box-shadow:0 28px 80px #17212b18}
+.theme-light .auth-visual{background:radial-gradient(ellipse at 38% 40%,#ffe4df 0%,#fff3ef 43%,#f2f6f5 100%)}
+.theme-light .auth-visual:after{border-color:#e7c7c1;box-shadow:0 0 0 45px #26343b05,0 0 0 90px #26343b03}
+.theme-light .auth-visual-orbit{border-color:#dbbdb6}
+.theme-light .auth-visual-icon{background:#fff;border-color:#efc9c3;color:#d44b40}
+.theme-light .auth-visual-copy>span{color:#9a6157}
+.theme-light .auth-visual-copy b{color:#27343b}
+.theme-light .auth-visual-tags span{color:#596970}
+.theme-light .auth-content>h1,.theme-light .auth-switch-account h1{color:#27343b}
+.theme-light .auth-subtitle,.theme-light .auth-switch-account p{color:#68777d}
+.theme-light .auth-switch-account p b{color:#36454b}
+.theme-light .auth-back{color:#68777d}
+.theme-light .auth-tabs{background:#f4f6f6;border-color:#e0e6e8}
+.theme-light .auth-tabs button{color:#647279}
+.theme-light .auth-tabs button.active{background:#fff;color:#2e3b41;box-shadow:0 2px 6px #17212b15}
+.theme-light .auth-form label{color:#45545b}
+.theme-light .auth-terms{color:#77858b}
+.theme-light .profile-topline .detail-back{color:#526168}
+.theme-light .profile-member-since{color:#65747a}
+.theme-light .profile-hero{background:radial-gradient(ellipse at 86% 20%,#fff0ec 0%,transparent 42%),linear-gradient(120deg,#fff,#f6f8f8);border-color:#e0e6e8;box-shadow:0 12px 30px #17212b0b}
+.theme-light .profile-hero h1{color:#26343a}
+.theme-light .profile-hero p{color:#647279}
+.theme-light .profile-hero .eyebrow{color:#68777d}
+.theme-light .profile-panel-heading h2{color:#2c3a40}
+.theme-light .profile-panel-heading p{color:#748188}
+.theme-light .profile-panel-icon{background:#f1f7f4;border-color:#dce9e2;color:#438364}
+.theme-light .profile-form label small{color:#75838a}
+.theme-light .profile-readonly,.theme-light .profile-metrics>div{background:#f7f9f9;border-color:#e3e8e9;color:#68767c}
+.theme-light .profile-readonly b,.theme-light .profile-metrics b{color:#29373d}
+.theme-light .profile-form-actions>span{color:#748188}
+.theme-light .profile-secondary-action{background:#f7f9f9;border-color:#dfe5e6;color:#46555c}
+.theme-light .profile-activity-list>div{border-color:#e6eaeb}
+.theme-light .profile-activity-list b{color:#35434a}
+.theme-light .profile-activity-list small{color:#748188}
+.theme-light .popular-searches{color:#6e7c82}
+.theme-light .popular-searches b{color:#4b5a61}
+.theme-light .popular-searches button{background:#fff;border-color:#dfe5e6;color:#5a6870}
+.theme-light .popular-searches button:hover{border-color:#e6aaa3;color:#b83831}
+.theme-light .art-glow{background:radial-gradient(circle,#ffe1d8 0%,#f8eae4 48%,transparent 72%)}
+.theme-light .art-orbit{border-color:#e3c9c2}
+.theme-light .art-profile{background:linear-gradient(145deg,#fff,#f5f8f7);border-color:#dfe6e5;box-shadow:0 30px 75px #38433c20}
+.theme-light .art-profile-head div:nth-child(2) span,.theme-light .art-metric-row span{color:#74827f}
+.theme-light .art-profile-rule,.theme-light .art-metric-row>div+div{border-color:#e4e9e8}
+.theme-light .art-profile-rule{background:#e4e9e8}
+.theme-light .art-profile-label{color:#75837f}
+.theme-light .art-metric-row b{color:#29383e}
+.theme-light .art-progress{background:#e5ebe8}
+.theme-light .art-tags span{background:#f3f6f5;border-color:#e1e7e5;color:#596a66}
+.theme-light .art-float{background:#fff;border-color:#e1e7e6;box-shadow:0 15px 32px #38433c20}
+.theme-light .art-float small{color:#71807c}
+.theme-light .art-float-icon{background:#fff0ec;color:#d64c40}
+.theme-light .art-company-mark{background:#edf5fa;border-color:#d8e6ee;color:#4c85a8}
+.theme-light .art-ornament{background:#fff;border-color:#e3e7e4;box-shadow:0 8px 20px #38433c18}
+.theme-light .profile-hero-avatar{background:linear-gradient(145deg,#fff0eb,#f6d8d0);border-color:#ecc8bf;color:#a8493e}
+.theme-light .profile-role-badge{background:#eef8f3;border-color:#d5eadf;color:#397a5e}
+.theme-light .profile-role-badge.employer{background:#fff2ef;border-color:#f0d7d1;color:#a54c41}
+.theme-light .account-avatar{box-shadow:0 0 0 2px #fff}
+@media(max-width:900px){.portal-theme-toggle{width:38px;height:38px;padding:0}.portal-theme-toggle span{display:none}}
+@media(max-width:680px){
+  .portal-header>.portal-theme-toggle{display:none}
+  .portal-theme-toggle{width:100%;height:auto;justify-content:flex-start;padding:12px 4px;border:0;border-radius:0;background:transparent!important;color:inherit;font-size:12px}
+  .portal-theme-toggle span{display:inline}
+  .theme-light .portal-theme-toggle{color:#47565d}
+}
